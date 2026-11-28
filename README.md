@@ -1,3 +1,6 @@
+[<img src="https://raw.githubusercontent.com/afdalhuda/afdalhuda/master/profile.gif" alt="👋 Hi there! I'm (Raymo(111|nd Li)|https://raymond.li)" title="👋 Hi there! I'm (Raymo(111|nd Li)|https://raymond.li)"/>](https://raymond.li/)
+
+![visitors](https://vbr.nathanchung.dev/badge?page_id=afdalhuda.afdalhuda&color=00cf00)
 ## Hi there 👋
 
 <!--
