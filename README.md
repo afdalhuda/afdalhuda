@@ -1,7 +1,7 @@
 [<img src="https://raw.githubusercontent.com/afdalhuda/afdalhuda/master/profile.gif" alt="👋 Hi there! I'm (Zandik)|https://www.afdalhuda.web.id)" title="👋 Hi there! I'm (Zandik)|https://www.afdalhuuda.web.id)"/>](https://www.afdalhuda.web.id)
 
 ![visitors](https://vbr.nathanchung.dev/badge?page_id=afdalhuda.afdalhuda&color=00cf00)
-## Hi there 👋
+## What do you want? 🙋🏼
 
 <!--
 **afdalhuda/afdalhuda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
